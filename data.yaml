@@ -1,0 +1,8 @@
+path: c:\Users\Kimo Store\Desktop\VR - ObjectDetection Project\yolo_dataset
+train: images/train
+val: images/val
+nc: 3
+names:
+- apple
+- banana
+- orange
